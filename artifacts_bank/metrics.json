@@ -1,0 +1,39 @@
+{
+    "best_params": {
+        "model__n_estimators": 500,
+        "model__min_samples_split": 10,
+        "model__min_samples_leaf": 1,
+        "model__max_depth": 20
+    },
+    "best_cv_score": 0.919078474217535,
+    "classification_report": {
+        "no": {
+            "precision": 0.8933823529411765,
+            "recall": 0.8272340425531914,
+            "f1-score": 0.8590366769774636,
+            "support": 1175.0
+        },
+        "yes": {
+            "precision": 0.8227074235807861,
+            "recall": 0.8903591682419659,
+            "f1-score": 0.8551974580118021,
+            "support": 1058.0
+        },
+        "accuracy": 0.8571428571428571,
+        "macro avg": {
+            "precision": 0.8580448882609812,
+            "recall": 0.8587966053975786,
+            "f1-score": 0.8571170674946329,
+            "support": 2233.0
+        },
+        "weighted avg": {
+            "precision": 0.8598964258192361,
+            "recall": 0.8571428571428571,
+            "f1-score": 0.8572176471227076,
+            "support": 2233.0
+        }
+    },
+    "test_roc_auc": 0.9230044644652696,
+    "test_avg_precision": 0.891509640706465,
+    "roc_curve_path": "artifacts_bank/roc_curve.png"
+}
