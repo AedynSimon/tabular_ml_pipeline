@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# Model artifacts
+artifacts/
+
+# Data (optional if you don’t want to commit raw data)
+data/
+
+# OS junk
+.DS_Store
